@@ -1,0 +1,205 @@
+/* ====== Global Style ====== */
+body {
+  background: #f4f6f8;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Header Style */
+header {
+  background: linear-gradient(135deg, #007bff, #6610f2);
+  color: white;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* ====== Container ====== */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ====== Table Styling ====== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background-color: #007bff;
+  color: white;
+  text-align: center;
+  padding: 12px;
+}
+
+td {
+  text-align: center;
+  padding: 10px;
+  vertical-align: middle;
+}
+
+tr:nth-child(even) {
+  background-color: #f8f9fa;
+}
+
+tr:hover {
+  background-color: #e9ecef;
+  transition: background 0.3s;
+}
+
+/* ====== Badge Style ====== */
+.badge {
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.badge.bg-success {
+  background-color: #28a745;
+}
+
+.badge.bg-warning {
+  background-color: #ffc107;
+  color: #333;
+}
+
+/* ====== Button Style ====== */
+button.btn {
+  border: none;
+  color: white;
+  border-radius: 6px;
+  padding: 6px 12px;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 0.9rem;
+}
+
+.btn-success {
+  background-color: #198754;
+}
+
+.btn-warning {
+  background-color: #fd7e14;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+}
+
+button.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* ====== Alert Style ====== */
+.alert {
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.alert-success {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  border: 1px solid #badbcc;
+}
+
+.alert-danger {
+  background-color: #f8d7da;
+  color: #842029;
+  border: 1px solid #f5c2c7;
+}
+
+/* ====== Form Style ====== */
+form {
+  display: inline-block;
+}
+
+input, textarea {
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  padding: 8px;
+  width: 100%;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+/* ====== Footer ====== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #343a40;
+  color: white;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-size: 0.9rem;
+}
+
+/* ====== Animation (optional) ====== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.container {
+  animation: fadeIn 0.6s ease-in-out;
+}
+body {
+  background-color: #f9fafb;
+  font-family: "Poppins", sans-serif;
+}
+
+h2 {
+  color: #333;
+  font-weight: 600;
+}
+
+.table {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th, .table td {
+  vertical-align: middle;
+}
+
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.badge {
+  font-size: 0.9rem;
+}
+
+.container {
+  max-width: 900px;
+}
